@@ -1,0 +1,42 @@
+{
+  "name": "reconagent",
+  "version": "1.0.0",
+  "description": "ReconAgent — AI-powered financial reconciliation agent",
+  "main": "dist/src/app.js",
+  "scripts": {
+    "dev": "tsx watch src/app.ts",
+    "build": "tsc",
+    "start": "node dist/src/app.js",
+    "migrate": "tsx scripts/migrate.ts",
+    "generate-data": "tsx scripts/generate_data.ts",
+    "test-tools": "tsx scripts/test_tools.ts",
+    "test-agent": "tsx scripts/test_agent.ts",
+    "test": "vitest run",
+    "db:backup": "tsx scripts/backup_and_clear.ts",
+    "db:restore": "tsx scripts/restore.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "pg": "^8.23.0",
+    "string-similarity": "^4.0.4"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.20.1",
+    "@types/pg": "^8.23.1",
+    "@types/string-similarity": "^4.0.2",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.23.13",
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.3"
+  }
+}
